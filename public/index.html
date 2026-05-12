@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Tracker</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Job Tracker</h1>
+      <div id="meta"></div>
+    </header>
+
+    <section class="filters">
+      <input id="search" type="search" placeholder="Search title or company…" />
+      <select id="category">
+        <option value="">All categories</option>
+        <option>Software</option>
+        <option>Hardware</option>
+        <option>Product</option>
+        <option>Other</option>
+      </select>
+      <select id="status">
+        <option value="">All statuses</option>
+        <option>New</option>
+        <option>Applied</option>
+        <option>Closed</option>
+      </select>
+      <button id="refresh" title="Reload from server">↻</button>
+    </section>
+
+    <main>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Company</th>
+            <th>Location</th>
+            <th>Category</th>
+            <th>Link</th>
+            <th>Status</th>
+            <th>Detected</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="empty" hidden>No jobs match these filters.</p>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
